@@ -317,7 +317,7 @@ COPY frontend/ ./
 RUN npm run build
 
 # マルチステージビルド: バックエンドビルド
-FROM golang:1.25-alpine AS backend-builder
+FROM golang:1.27.5-alpine AS backend-builder
 
 WORKDIR /app/backend
 
