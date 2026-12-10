@@ -1,5 +1,5 @@
 # マルチステージビルド: フロントエンドビルド
-FROM node:20-alpine AS frontend-builder
+FROM node:24.24.0-alpine AS frontend-builder
 
 WORKDIR /app/frontend
 
